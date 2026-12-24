@@ -104,7 +104,7 @@ With Microsoft Excel open: `make this table look decent`, `add a total row and a
 
 ## About you
 
-`learn me` lets it read, as far as macOS allows: Messages, Mail (of Outlook only the subjects of mails you sent), Calendar, Contacts, Photos (when, roughly where, and the names of albums, but no pictures), Notes, and what you typed to Claude Code and what it noted. Pieces of it go to Claude to be summed up (nothing from Contacts), without passwords, card numbers and codes. What stays are short sentences about you, in plain text files on your Mac. After that it learns what is new once a day. (Your yes to Nine's question at the first start does the same without Photos and Notes. It also lets Nine look a few times a day for what needs you.)
+`learn me` lets it read, as far as macOS allows: Messages, Mail (of Outlook only the subjects of mails you sent), Calendar, Contacts, Photos (when, roughly where, and the names of albums, but no pictures), Notes, and what you typed to Claude Code and what it noted. Pieces of it go to Claude to be summed up (nothing from Contacts), without passwords, card numbers and codes. What stays are short sentences about you, in plain text files on your Mac. After that it learns what is new once a day. (Your yes to Nine's question at the first start does the same, but Photos and Notes only if you have already let Claude9 into them. It also lets Nine look a few times a day for what needs you.)
 
 `what do you know about me?` ⚡ · `remember that Anna is my sister` ⚡ · `forget that Anna is my sister` ⚡ · `stop learning` ⚡ · `when I say "standup", open Linear and Slack side by side` ⚡
 

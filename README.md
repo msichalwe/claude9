@@ -27,13 +27,13 @@ Nine knows which window is in front. Tell it what you want, and it swims to the 
 
 **It uses your Mac like you do.** Nine opens apps, clicks, types, scrolls, drags and uses menus, and shows you each step. Grab the mouse and it lets go; let go and it carries on.
 
-**You can talk with it.** Press **Control-Space** (⌃Space) and type, or hold the two keys and talk. Nine hears you only while you hold them, unless you switch on *Always Listen* (menu **C9** at the top right of the screen, under *Voice*). Then it hears “stop”, “wait” and “no, I meant…” while it works. What it takes for talk with somebody else in the room is sent nowhere. It can be wrong now and then: [how it listens](docs/how-it-listens.md).
+**You can talk with it.** Press **Control-Space** (⌃Space) and type, or hold the two keys and talk. Nine hears you only while you hold them, unless you switch on *Always Listen* (menu **C9** at the top right of the screen, under *Voice*). Then it hears “stop”, “wait” and “no, I meant…” while it works. When it thinks that you are talking to somebody else, it sends nothing. It can be wrong now and then: [how it listens](docs/how-it-listens.md).
 
 **Some steps stay yours.** Paying, signing in, a code from your phone: it hands them to you, watches for you to finish, and carries on by itself.
 
 **There is a schedule.** “Every weekday at 8 summarise my unread mail.” “When a new PDF lands in Downloads, summarise it.”
 
-**It speaks up when something needs you.** After your yes it looks at your mail, messages and calendar: somebody has been waiting for your answer since Monday, two appointments are at the same time. Or you tell it what to keep an eye on: “Ping me when the flight to Oslo is below 80 €.” It is one line in the notch, as a rule a few times a day. What you have not asked for waits while you type or talk. Say `only when I ask`, and it keeps quiet.
+**It speaks up when something needs you.** After your yes it looks at your mail, messages and calendar and tells you: somebody has been waiting for your answer since Monday, two appointments are at the same time. Or you tell it what to keep an eye on: “Ping me when the flight to Oslo is below 80 €.” It is one line in the notch, as a rule a few times a day. What you have not asked for waits while you type or talk. Say `only when I ask`, and it keeps quiet.
 
 **Nine knows what you had open.** “Open that page about lamps again.” For 21 days it remembers, on your Mac, which windows, files and web pages you had open and when, but never what was in them. This is on from the start; you can switch it off in the C9 menu, under *Remember What I Work On*.
 
@@ -68,7 +68,7 @@ open build/Claude9.app
 Now Nine looks out of the notch, and you can close Terminal.
 
 1. macOS asks for **Accessibility**. That is how Nine reads windows and presses buttons. Press *Open System Settings* and switch on *Claude9* in the list (the blue icon with the orange face).
-2. Nine asks one question: *Shall I get to know you?* If you say yes, it reads your calendar, your contacts, what you typed to Claude Code and, once you have allowed that too, your messages and mail. (Notes, and when and where you took photos, only after `learn me`.) Pieces go to Claude, at once and then a few times a day. In return Nine writes like you, knows who Anna is and tells you what needs you. If you would rather not, do nothing: the line goes away and comes back once, on another day. (Your name and the apps you use most it notes anyway, as any program on a Mac could.)
+2. Nine asks one question: *Shall I get to know you?* If you say yes, it reads your calendar, your contacts, what you typed to Claude Code and, once you have allowed that too, your messages and mail. (Notes, and when and where you took photos, only if you let Claude9 into those apps.) Pieces go to Claude, at once and then a few times a day. In return Nine writes like you, knows who Anna is and tells you what needs you. If you would rather not, do nothing: the line goes away and comes back once, on another day. (Your name and the apps you use most it notes anyway, as any program on a Mac could.)
 3. Press **⌃Space** and type *what's on my screen?* (If that changes your keyboard language, the C9 menu shows which keys to press instead.)
 
 macOS asks for most other permissions when Nine first needs them. After **Screen & System Audio Recording** quit Claude9 and open it again. For Messages and Mail Nine asks you itself: press *Open Settings*, switch on *Claude9* in the list (**Full Disk Access**) and choose *Quit & Reopen*. *Quit Claude9*, *Open Claude9 When I Log In* and all settings are in the C9 menu. The app lies in your home folder, under *claude9 › build*.
@@ -143,7 +143,7 @@ The full list is in [How it works](docs/how-it-works.md#limits).
 
 **Can I go on working while it does something?** At first it borrows your pointer. Switch off *Work Where I Can See It* in the C9 menu, and it works in the background with a pointer of its own.
 
-**Does it use up my Claude plan?** All that Nine asks Claude counts against the plan or API key that Claude Code is signed in with: your commands (they go to Opus, a big Claude, unless you choose a smaller one in the C9 menu), the work in the background, and what Nine looks up by itself after your yes. How much of a plan a day takes has not been measured yet. (But if `ANTHROPIC_API_KEY` is set in your Terminal, that key pays.)
+**Does it use up my Claude plan?** All that Nine asks Claude counts against the plan or API key that Claude Code is signed in with: your commands (they go to Opus, a big Claude, unless you choose a smaller one in the C9 menu), the work in the background, and what Nine looks up by itself after your yes. How much of a plan a day takes has not been measured yet. (But if you open Claude9 from a Terminal in which `ANTHROPIC_API_KEY` is set, that key pays.)
 
 **Is that allowed?** Anthropic lets people use their plan in Claude Code, which is what Claude9 starts, and asks makers of other programs to use API keys ([their rules](https://code.claude.com/docs/en/legal-and-compliance)). Nobody there has looked at Claude9. With an API key you are on the safe side.
 
