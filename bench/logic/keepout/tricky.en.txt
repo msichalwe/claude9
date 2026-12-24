@@ -1,0 +1,143 @@
+close Slack and don't open it again
+quit Slack and don't reopen it
+don't let Slack start at login
+stop Slack from opening at login
+stop Slack from opening by itself
+stop Slack from opening every time I start my Mac
+stop WhatsApp notifications
+turn off notifications for WhatsApp
+don't show WhatsApp notifications any more
+don't send that through WhatsApp
+don't use WhatsApp for that, use Messages
+don't use Slack for this
+don't open links in Safari
+don't open PDFs in Preview
+don't open it in Word, use Pages
+never open links in Chrome
+always open links in Firefox, not in Safari
+don't use Siri's voice
+use Safari, not Chrome
+not Slack, Discord
+no, not Slack
+stay out of the way while I'm in Zoom
+get out of Zoom
+leave the Zoom call
+leave Slack open
+leave Mail in the background
+leave Notes where it is
+leave my calendar free on Friday
+keep my calendar free tomorrow
+keep Friday off my calendar
+keep that out of my notes
+keep this out of the Mail
+take the draft out of Mail
+get the photos out of WhatsApp
+move this out of Notes into Pages
+copy the text out of Preview
+keep Slack out of the Dock
+keep Spotify off the first page
+take Slack off the Dock
+take Chrome off my Dock
+hands off, I'm typing in Word
+don't read it out loud
+don't read my messages out loud
+don't touch the Photoshop file
+don't touch the numbers in column B
+don't look at the news today, just tell me the weather
+don't play music in the evening
+stop playing Music
+stop the music
+stop using dark mode
+stop looking for it
+don't use my name in the mail
+don't check the spelling in Word
+don't open Mail yet
+don't open Slack now
+don't open Slack until I'm done
+don't open Slack before 9
+don't use Terminal for that
+do not open the calendar, just tell me when I'm free
+you don't need to open Safari
+you don't have to use Word for that
+you shouldn't open so many tabs in Safari
+you can't use Word on this file
+I can't open WhatsApp
+I can't use Zoom
+I don't use Slack any more
+I don't use Outlook
+I never use Safari
+nobody uses Skype any more
+Slack isn't working
+WhatsApp is not opening
+Mail won't open
+Mail doesn't load
+Slack is off
+Spotify is off limits at work, right
+is WhatsApp blocked
+is Slack forbidden here
+why can't you read WhatsApp
+why can't you use Safari
+what apps are you kept out of
+which apps can't you use
+which apps are off limits
+show me the list of apps you stay out of
+block Slack on my calendar
+block an hour in Calendar
+block that number in Phone
+block this sender in Mail
+block WhatsApp
+block WhatsApp on Friday
+unblock Anna in WhatsApp
+unblock the sender in Mail
+lock my notes
+lock the note
+unlock the note
+unlock Notes
+unlock my notes
+allow Zoom to use the camera
+allow notifications from Slack
+let Slack send notifications
+let Zoom record my screen
+let me use Slack
+let me into Slack
+let me read that in Notes
+let me see my calendar
+let me see my mail again
+open Slack again
+start Zoom again
+show Slack again
+show me my notes again
+read my notes again
+read the mail from Tom again
+check Slack again
+check my calendar again
+look at Safari again
+look in Notes again
+you can close Safari now
+you can quit Slack now
+you may close Mail
+you may quit Zoom when the call is over
+you can go on
+you can use Safari for this
+you can use Word or Pages
+you can use my Notes for that
+you may use the Terminal for this
+you can open Slack now
+you can read it in Mail
+can you open Slack again
+can you use Safari instead
+could you check WhatsApp for me
+may I use Slack
+can I use Zoom without an account
+Slack is okay again
+Zoom works again
+the calendar is free again
+is the calendar okay
+everything in Notes is fine
+Music is allowed at school
+Terminal is fine for that
+Safari is fine for that
+Safari is fine
+Chrome is ok
+Word is OK too
+Slack is fine, but the text is too long

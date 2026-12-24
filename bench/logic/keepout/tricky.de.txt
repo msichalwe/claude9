@@ -1,0 +1,117 @@
+schließ Slack und öffne es nicht wieder
+beende Slack und mach es nicht wieder auf
+Slack soll beim Anmelden nicht starten
+Slack soll sich nicht von selbst öffnen
+stell die Mitteilungen von WhatsApp aus
+keine Mitteilungen mehr von WhatsApp
+zeig mir keine Mitteilungen von WhatsApp mehr
+schick das nicht über WhatsApp
+nimm dafür nicht WhatsApp, sondern Nachrichten
+nutz dafür nicht Slack
+öffne Links nicht in Safari
+öffne PDFs nicht in der Vorschau
+öffne es nicht in Word, nimm Pages
+öffne nie Links in Chrome
+nimm Safari, nicht Chrome
+nicht Slack, Discord
+nein, nicht Slack
+bleib leise, solange ich in Zoom bin
+geh aus Zoom raus
+verlass den Zoom-Anruf
+lass Slack offen
+lass Mail im Hintergrund
+lass Notizen, wo es ist
+halt meinen Kalender am Freitag frei
+halt mir den Freitag im Kalender frei
+halt das aus meinen Notizen raus
+nimm den Entwurf aus Mail raus
+hol die Fotos aus WhatsApp
+nimm Slack aus dem Dock
+nimm Chrome aus dem Dock
+Finger weg, ich schreibe in Word
+lies es nicht laut vor
+lies meine Nachrichten nicht laut vor
+fass die Photoshop-Datei nicht an
+fass die Zahlen in Spalte B nicht an
+schau heute nicht in die Nachrichten, sag mir nur das Wetter
+spiel abends keine Musik
+hör auf, Musik zu spielen
+mach die Musik aus
+hör auf zu suchen
+öffne Mail noch nicht
+öffne Slack jetzt nicht
+öffne Slack erst, wenn ich fertig bin
+öffne Slack nicht vor 9
+nimm dafür nicht das Terminal
+öffne nicht den Kalender, sag mir nur, wann ich frei bin
+du musst Safari nicht öffnen
+du musst dafür nicht Word nehmen
+du sollst nicht so viele Tabs in Safari öffnen
+ich kann WhatsApp nicht öffnen
+ich kann Zoom nicht benutzen
+ich benutze Slack nicht mehr
+ich nutze Outlook nicht mehr
+niemand benutzt mehr Skype
+Slack geht nicht
+Mail lässt sich nicht öffnen
+Mail lädt nicht
+Slack ist aus
+ist WhatsApp gesperrt
+ist Slack hier verboten
+warum kannst du WhatsApp nicht lesen
+warum kannst du Safari nicht benutzen
+aus welchen Apps hältst du dich raus
+welche Apps darfst du nicht benutzen
+zeig mir die Liste der Apps, aus denen du dich raushältst
+trag mir eine Sperre in den Kalender ein
+sperr mir eine Stunde im Kalender
+sperr diese Nummer in Telefon
+sperr diesen Absender in Mail
+blockier den Absender in Mail
+entsperr Anna in WhatsApp
+entsperr den Absender in Mail
+sperr meine Notiz
+entsperr die Notiz
+erlaub Zoom die Kamera
+erlaub Mitteilungen von Slack
+lass Slack Mitteilungen schicken
+lass Zoom meinen Bildschirm aufnehmen
+lass mich Slack benutzen
+lass mich das in Notizen lesen
+lass mich meinen Kalender sehen
+öffne Slack wieder
+starte Zoom wieder
+zeig mir Slack wieder
+zeig mir meine Notizen noch mal
+lies die Mail von Tom noch mal
+schau noch mal in Slack
+schau noch mal in meinen Kalender
+schau wieder in Safari
+du kannst Safari jetzt schließen
+du kannst Slack jetzt beenden
+du darfst Mail schließen
+du darfst Zoom beenden, wenn der Anruf vorbei ist
+du kannst weitermachen
+du kannst dafür Safari nehmen
+du kannst Word oder Pages nehmen
+du kannst dafür meine Notizen benutzen
+du darfst dafür das Terminal benutzen
+du kannst Slack jetzt öffnen
+du kannst es in Mail lesen
+kannst du Slack wieder öffnen
+kannst du stattdessen Safari benutzen
+könntest du WhatsApp für mich prüfen
+darf ich Slack benutzen
+kann ich Zoom ohne Konto benutzen
+Slack ist wieder okay
+Zoom geht wieder
+der Kalender ist wieder frei
+ist der Kalender okay
+in Notizen ist alles gut
+Musik ist in der Schule erlaubt
+Terminal ist dafür in Ordnung
+Safari passt dafür
+Safari ist okay
+Chrome ist ok
+Word ist auch ok
+Slack ist gut, aber der Text ist zu lang

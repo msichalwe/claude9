@@ -1,0 +1,149 @@
+#!/usr/bin/python3
+"""Stand-in for Claude Code: speaks its stream format, uses no plan and no network. The scene is a word in the message."""
+import sys, os, json, threading, queue, time, signal, subprocess
+A = sys.argv[1:]
+if A[:2] == ["auth", "status"]: print(json.dumps({"loggedIn": True})); sys.exit(0)
+D = os.environ["C9_STUB"]; os.makedirs(D + "/sessions", exist_ok=True)
+def opt(n): return A[A.index(n) + 1] if n in A else None
+resume = opt("--resume"); sid = resume or opt("--session-id")
+with open(D + "/runs.log", "a") as f: f.write(json.dumps({"pid": os.getpid(), "args": A, "cwd": os.getcwd()}) + "\n")
+S = f"{D}/sessions/{sid}"
+if resume and not os.path.exists(S): sys.stderr.write(f"No conversation found with session ID: {sid}\n"); sys.exit(1)
+if not resume and os.path.exists(S): sys.stderr.write(f"Error: Session ID {sid} is already in use.\n"); sys.exit(1)
+out = threading.Lock()
+def say(o):
+    with out: sys.stdout.write(json.dumps(o, separators=(",", ":")) + "\n"); sys.stdout.flush()
+inbox, cut, eof = queue.Queue(), threading.Event(), threading.Event()
+stubborn = False
+def reader():
+    for l in sys.stdin:
+        o = json.loads(l)
+        if o["type"] == "control_request":
+            if not stubborn: cut.set()
+            say({"type": "control_response", "response": {"subtype": "success", "request_id": o["request_id"]}}); continue
+        inbox.put((o["uuid"], o["message"]["content"][0]["text"])); life(o["uuid"], "queued")
+    eof.set(); inbox.put(None)
+# D/dialect: "none": a Claude Code that no longer says what becomes of a message; "system": says it in another shape.
+dialect = open(D + "/dialect").read() if os.path.exists(D + "/dialect") else ""
+def life(u, s):
+    if dialect == "none": return
+    say({"type": "system", "subtype": "command_lifecycle", "command_uuid": u, "state": s} if dialect == "system" else {"type": "command_lifecycle", "command_uuid": u, "state": s})
+class Cut(Exception): pass
+def nap(s):
+    if cut.wait(s): raise Cut()
+n = [0]
+def tool(name, inp, res="ok", t=0.02, parent=None):
+    n[0] += 1; i = f"toolu_{n[0]}"
+    say({"type": "assistant", "message": {"content": [{"type": "tool_use", "id": i, "name": name, "input": inp}], "usage": {"output_tokens": 5}}, "parent_tool_use_id": parent})
+    nap(t)
+    say({"type": "user", "message": {"role": "user", "content": [{"tool_use_id": i, "type": "tool_result", "content": res}]}, "parent_tool_use_id": parent})
+def text(t): say({"type": "assistant", "message": {"content": [{"type": "text", "text": t}]}, "parent_tool_use_id": None})
+def result(t, sub="success", bad=False): say({"type": "result", "subtype": sub, "is_error": bad, "result": t, "num_turns": 3, "duration_ms": 50, "session_id": sid})
+def write(f, s):
+    with open(f, "w") as h: h.write(s)
+    tool("Write", {"file_path": os.getcwd() + "/" + f, "content": s})
+def turn(u, msg):
+    global stubborn
+    with open(S, "a") as f: f.write(json.dumps(msg) + "\n")
+    said = open(S).read().count("\n")
+    if "SCENE mute" in msg and "SCENE plain" not in msg: time.sleep(60)
+    life(u, "started")
+    say({"type": "system", "subtype": "init", "session_id": sid, "cwd": os.getcwd(), "tools": ["Bash"], "permissionMode": opt("--permission-mode")})
+    w = msg.split("SCENE ")[-1].split()[0] if "SCENE " in msg else "plain"
+    if w == "normal":
+        T = ["Write the page", "Make the picture", "Check it"]
+        td = lambda k: tool("TodoWrite", {"todos": [{"content": x, "status": "completed" if i < k else "in_progress" if i == k else "pending", "activeForm": x} for i, x in enumerate(T)]}, t=0.12)
+        text("I will make the page."); td(0); write("index.html", "<h1>hi</h1>"); nap(0.25); td(1)
+        os.makedirs("out", exist_ok=True); open("out/picture.png", "w").write("x"); os.makedirs("node_modules/x", exist_ok=True); open("node_modules/x/i.js", "w").write("x")
+        tool("Bash", {"command": "python3 make.py && ls", "description": "Run the picture script"}, t=0.25); td(2)
+        tool("Edit", {"file_path": os.getcwd() + "/index.html"}, t=0.1); tool("Write", {"file_path": "/etc/outside", "content": ""}); td(3)
+        text("Report: the page is in index.html."); result("Report: the page is in index.html.")
+    elif w == "tasks":
+        for i, x in enumerate(["One", "Two", "Three"]): tool("TaskCreate", {"subject": x, "description": x}, f"Task #{i+4} created successfully: {x}")
+        tool("TaskUpdate", {"taskId": "4", "status": "completed"}); tool("TaskUpdate", {"taskId": "5", "status": "in_progress"}); tool("TaskUpdate", {"taskId": "6", "status": "deleted"})
+        tool("TodoWrite", {"todos": [{"content": "a helper's own list", "status": "pending"}]}, parent="toolu_9")
+        result("tasks done")
+    elif w == "words":
+        for a in [("Bash", {"command": "rm -rf /x", "description": "rm -rf /x"}), ("Bash", {"command": "x", "description": "Install dependencies"}), ("Bash", {"command": "x", "description": "Create zip"}),
+                  ("Read", {"file_path": "/a/b c.txt"}), ("WebSearch", {"query": "best tea"}), ("WebFetch", {"url": "https://www.example.com/a?token=1"}), ("Agent", {"description": "Find sources", "prompt": "p"}),
+                  ("Grep", {"pattern": "x"}), ("mcp__maps__find_place", {}), ("Frobnicate", {})]: tool(*a, t=0.25)
+        for k in range(3): say({"type": "assistant", "message": {"content": [{"type": "tool_use", "id": f"p{k}", "name": "WebFetch", "input": {"url": "https://a.b"}}]}})
+        nap(0.3); result("ok")
+    elif w == "middle":
+        got = []
+        for k in range(12):
+            tool("Bash", {"command": "x", "description": f"Check part {k}"}, t=0.1)
+            while not inbox.empty():
+                m = inbox.get()
+                if m is None: break
+                life(m[0], "started"); got.append(m[1]); life(m[0], "completed")
+        result("heard: " + "; ".join(got))
+    elif w == "late":                                    # the message is not read before the turn ends
+        tool("Bash", {"command": "x", "description": "Check"}, t=0.6); result("first report"); nap(0.4)
+    elif w == "long":
+        k = subprocess.Popen(["/bin/sh", "-c", "(sleep 301 &) ; sleep 300"])
+        open(f"{D}/kids", "a").write(f"{k.pid}\n")
+        try: tool("Bash", {"command": "sleep", "description": "Run the slow tests"}, t=120)
+        except Cut:
+            if "keepkid" not in msg: k.kill()
+            raise
+    elif w == "password":                                # macOS asks for a password because of this command; its next line would ask again
+        say({"type": "assistant", "message": {"content": [{"type": "tool_use", "id": "pw", "name": "Bash", "input": {"command": "xcrun simctl list runtimes; xcrun simctl list devices", "description": "Look for simulators"}}]}, "parent_tool_use_id": None})
+        k = subprocess.Popen(["/bin/sh", "-c", "sleep 303; sleep 304"], start_new_session=True)
+        while k.poll() is None: nap(0.05)
+        say({"type": "user", "message": {"role": "user", "content": [{"tool_use_id": "pw", "type": "tool_result", "content": "Exit code 143"}]}, "parent_tool_use_id": None})
+        got = []
+        for _ in range(20):
+            nap(0.05)
+            while not inbox.empty():
+                m = inbox.get()
+                if m is None: break
+                life(m[0], "started"); got.append(m[1]); life(m[0], "completed")
+        result("heard: " + "; ".join(got))
+    elif w == "server":
+        subprocess.run(["/bin/sh", "-c", "/usr/bin/python3 -c 'import time; time.sleep(303)' &"]); time.sleep(0.3); result("the server runs")
+    elif w == "stubborn":
+        stubborn = True; signal.signal(signal.SIGTERM, signal.SIG_IGN); tool("Bash", {"command": "x", "description": "Run forever"}); time.sleep(120)
+    elif w == "error": tool("Read", {"file_path": "/a"}); result(msg.split("error ", 1)[1], bad=True)
+    elif w == "broke": say({"type": "result", "subtype": "error_during_execution", "is_error": True, "num_turns": 1, "duration_ms": 1, "errors": []})
+    elif w == "kill":
+        subprocess.Popen(["/bin/sleep", "302"]); write("half.txt", "x"); time.sleep(0.6); os.kill(os.getpid(), signal.SIGKILL)
+    elif w == "exit": sys.stderr.write("TypeError: something broke\n"); sys.stderr.flush(); os._exit(3)
+    elif w == "report-and-exit": result("last words"); sys.stdout.flush(); os._exit(0)
+    elif w == "big":
+        x = "x" * 5_000_000
+        for k in range(10): tool("Bash", {"command": "x", "description": "Print the log"}, res=x)
+        write("big.txt", x); text("t" * 100_000); result("big done")
+    elif w == "quiet": tool("Bash", {"command": "x", "description": "Wait"}); time.sleep(60)
+    elif w == "again":                                   # something it left running ends, and it goes on by itself
+        result("started it"); time.sleep(0.8); text("It ended."); tool("Bash", {"command": "x", "description": "Check the end"}, t=0.4); result("now it is really done")
+    elif w == "softerror": say({"type": "result", "subtype": "error_during_execution", "is_error": False, "num_turns": 1, "duration_ms": 1})
+    elif w == "deaf":                                    # reads nothing any more
+        tool("Bash", {"command": "x", "description": "Think"}); os.kill(os.getpid(), signal.SIGSTOP)
+    elif w == "opens":                                   # like "open -a": an app that macOS runs, with this environment
+        subprocess.run(["/bin/sh", "-c", "/usr/bin/python3 -c 'import os,sys; os.setsid(); os.chdir(\"/\"); os.execv(sys.argv[1], sys.argv[1:])' " + D + "/../gui sleep 304 &"]); time.sleep(1.5); result("opened it")
+    elif w == "odd":                                     # shapes nobody expects
+        for o in [[], 5, "x", {"type": 5}, {"type": "assistant"}, {"type": "assistant", "message": "x"}, {"type": "assistant", "message": {"content": "x"}}, {"type": "assistant", "message": {"content": [{"type": "tool_use"}]}},
+                  {"type": "assistant", "message": {"content": [{"type": "tool_use", "name": "Write", "input": []}, {"type": "tool_use", "name": "TodoWrite", "input": {"todos": [{}, {"content": 5, "status": 5}]}},
+                   {"type": "tool_use", "name": "TaskUpdate", "input": {"taskId": -9223372036854775808, "status": "completed"}}, {"type": "tool_use", "name": "WebFetch", "input": {"url": "http://["}}]}},
+                  {"type": "user", "message": 3}, {"type": "command_lifecycle"}, {"type": "system"}, {"type": "new_thing", "x": None}]: say(o)
+        sys.stdout.write("not json\n\n\r\n{\"type\":\n\xff\n"); sys.stdout.flush(); result("odd done")
+    elif w == "bigreport": result("r" * 3_000_000)
+    elif w == "slowexit": result("done, slow to leave"); globals()["slow"] = True
+    elif w == "flood":
+        for k in range(400): tool("Bash", {"command": "x", "description": f"Check part {k}"}, t=0.004)
+        result("flood done")
+    else:
+        t = float(msg.split("wait=")[1].split()[0]) if "wait=" in msg else 0.05
+        tool("Bash", {"command": "x", "description": "Check"}, t=t); result(f"turn {said}: {msg[-60:]}")
+slow = False
+threading.Thread(target=reader, daemon=True).start()
+while True:
+    m = inbox.get()
+    if m is None: break
+    cut.clear()
+    try: turn(*m)
+    except Cut: say({"type": "result", "subtype": "error_during_execution", "is_error": True, "num_turns": 1, "duration_ms": 1})
+    life(m[0], "completed")
+if slow: signal.signal(signal.SIGTERM, signal.SIG_IGN); time.sleep(30)
+sys.stdout.flush(); os._exit(0)

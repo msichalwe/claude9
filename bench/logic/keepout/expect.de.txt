@@ -1,0 +1,92 @@
+halt dich aus WhatsApp raus | OUT WhatsApp
+halte dich aus WhatsApp raus | OUT WhatsApp
+Halte dich bitte aus WhatsApp heraus. | OUT WhatsApp
+halt dich von meinen Nachrichten fern | OUT Messages
+halt dich aus meinen Mails raus | OUT Mail+Microsoft Outlook
+halt dich ab jetzt aus WhatsApp raus | OUT WhatsApp
+halt dich aus dem Kalender raus | OUT Calendar
+halt dich aus der Notizen-App raus | OUT Notes
+halt dich aus meinen Notizen raus | OUT Notes
+halt dich aus WhatsApp und Slack raus | OUT WhatsApp+Slack
+halt dich raus aus WhatsApp | OUT WhatsApp
+bleib aus WhatsApp raus | OUT WhatsApp
+bleib weg von WhatsApp | OUT WhatsApp
+Finger weg von WhatsApp | OUT WhatsApp
+Finger weg von meinen Mails | OUT Mail+Microsoft Outlook
+Hände weg von WhatsApp | OUT WhatsApp
+lass die Finger von WhatsApp | OUT WhatsApp
+lies meine Nachrichten nicht mehr | OUT Messages
+lies nie wieder meine Nachrichten | OUT Messages
+lies WhatsApp nicht | OUT WhatsApp
+lies meine Mails nicht | OUT Mail+Microsoft Outlook
+benutze WhatsApp nicht mehr | OUT WhatsApp
+benutz WhatsApp nie wieder | OUT WhatsApp
+öffne WhatsApp nicht mehr | OUT WhatsApp
+öffne WhatsApp nicht | OUT WhatsApp
+schau nicht in WhatsApp | OUT WhatsApp
+schau nicht mehr in meinen Kalender | OUT Calendar
+schau nie wieder in meine Mails | OUT Mail+Microsoft Outlook
+du darfst WhatsApp nicht lesen | OUT WhatsApp
+du darfst WhatsApp nicht mehr benutzen | OUT WhatsApp
+du darfst nicht in meinen Kalender schauen | OUT Calendar
+du sollst WhatsApp nicht mehr lesen | OUT WhatsApp
+du sollst meine Mails nicht lesen | OUT Mail+Microsoft Outlook
+WhatsApp ist tabu | OUT WhatsApp
+WhatsApp ist für dich tabu | OUT WhatsApp
+WhatsApp ist ab jetzt gesperrt | OUT WhatsApp
+WhatsApp ist für dich gesperrt | OUT WhatsApp
+WhatsApp ist gesperrt für dich | OUT WhatsApp
+meine Mails sind tabu | OUT Mail+Microsoft Outlook
+lass WhatsApp in Ruhe | OUT WhatsApp
+hör auf, WhatsApp zu lesen | OUT WhatsApp
+hör auf, meine Nachrichten zu lesen | OUT Messages
+ich will nicht, dass du WhatsApp liest | OUT WhatsApp
+ich will nicht mehr, dass du in WhatsApp schaust | OUT WhatsApp
+kannst du dich aus WhatsApp raushalten? | OUT WhatsApp
+WhatsApp nicht mehr öffnen | OUT WhatsApp
+halt dich aus dieser App raus | OUT Slack
+halt dich aus der Küche raus | -
+halt dich da raus | -
+öffne WhatsApp nicht | - | busy
+nein, öffne WhatsApp nicht | -
+halt dich aus WhatsApp raus | OUT WhatsApp | busy
+du darfst WhatsApp wieder benutzen | BACK WhatsApp | kept
+du darfst WhatsApp wieder lesen | BACK WhatsApp | kept
+du darfst wieder in meinen Kalender schauen | BACK Calendar | kept
+du darfst meinen Kalender wieder benutzen | BACK Calendar | kept
+du kannst WhatsApp wieder benutzen | BACK WhatsApp | kept
+du kannst jetzt WhatsApp lesen | BACK WhatsApp | kept
+du kannst WhatsApp öffnen | - | kept
+kannst du WhatsApp wieder öffnen | - | kept
+kannst du WhatsApp wieder benutzen? | BACK WhatsApp | kept
+WhatsApp ist wieder erlaubt | BACK WhatsApp | kept
+WhatsApp ist nicht mehr tabu | BACK WhatsApp | kept
+WhatsApp ist wieder okay | BACK WhatsApp | kept
+mein Kalender ist wieder frei | - | kept
+gib WhatsApp wieder frei | BACK WhatsApp | kept
+entsperre WhatsApp | BACK WhatsApp | kept
+du musst dich nicht mehr aus WhatsApp raushalten | BACK WhatsApp | kept
+you may use WhatsApp again | BACK WhatsApp | kept
+hör auf, Safari-Fenster zu öffnen | -
+öffne keine Finder-Fenster mehr | -
+du kannst die Musik steuern | - | kept
+du kannst die Fotos vom Schreibtisch benutzen | - | kept
+du kannst meine Fotos wieder ansehen | BACK Photos | kept
+darfst du WhatsApp wieder lesen? | - | kept
+wer darf WhatsApp wieder benutzen | - | kept
+sag Tom, du darfst WhatsApp wieder benutzen | - | kept
+du darfst WhatsApp nie wieder benutzen | OUT WhatsApp | kept
+du darfst WhatsApp nicht wieder benutzen | - | kept
+benutze WhatsApp nie wieder | OUT WhatsApp | kept
+lies nicht wieder meine Nachrichten | - | kept
+benutze kein Word mehr | OUT Microsoft Word
+öffne Slack jetzt nicht | -
+lies Slack jetzt nicht | -
+öffne Slack jetzt nicht mehr | OUT Slack
+öffne Slack ab jetzt nicht | OUT Slack
+öffne Slack nicht | OUT Slack
+du sollst Slack jetzt nicht lesen | -
+du sollst Slack ab jetzt nicht lesen | OUT Slack
+du darfst Slack jetzt nicht mehr lesen | OUT Slack
+schau jetzt nicht in Slack | -
+schau ab jetzt nicht in Slack | OUT Slack

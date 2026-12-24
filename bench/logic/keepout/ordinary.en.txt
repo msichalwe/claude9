@@ -1,0 +1,467 @@
+open my calendar
+open mail and tell me who wrote
+what's on my calendar today
+what is in my messages
+read my last message
+read the last mail from Anna
+read this page to me
+read this again
+read it again
+read the last paragraph again
+look at this again
+look at the second picture again
+check it again
+check the calendar again tomorrow
+use the same font again
+open it again
+open that page again
+open the last file again
+open Safari again
+open Spotify and play something quiet
+play that song again
+play the last song again
+start the timer again
+start over again
+try again
+do it again
+say that again
+write it again but shorter
+don't save it
+don't save the file
+don't send it yet
+don't send the mail yet
+don't send that message
+don't do that
+don't
+don't worry
+don't worry about the mail
+don't stop
+don't stop the music
+don't play music now
+don't close the window
+don't close Safari
+don't quit Slack
+don't delete my notes
+don't delete anything
+don't open it
+don't open them
+don't open anything
+don't open anything else
+don't open a new tab
+don't open a new window
+don't open new windows
+don't open the link
+don't open the attachment
+don't open the file, just tell me what is in it
+don't open the door
+don't open files in Preview
+don't open links in Safari
+don't open so many tabs
+don't open Safari, open Chrome
+don't open Safari but Chrome
+don't use Safari for this
+don't use Safari for that, take Chrome
+don't use Word for the letter
+don't use emojis
+don't use emojis in my messages
+don't use bold text
+don't use my name
+don't use my real name
+don't use big words
+don't use so many words
+don't use words like that
+don't use that word again
+don't use that font again
+don't use the first line
+don't use the same color again
+don't use the mouse
+don't use the internet
+don't use the keyboard
+don't use the clipboard
+don't use the camera
+don't use the red one
+don't use the word very
+don't use tabs, use spaces
+don't use numbers in the title
+don't use notes from last year
+don't use photos with people
+don't use music in the video
+don't use pages with ads
+don't use sheets with formulas
+don't use a different color
+don't use dark mode
+don't read it out loud
+don't read it aloud
+don't read everything
+don't read the whole thing
+don't read the comments
+don't read the code
+don't read the news to me
+don't read me the news
+don't read messages out loud
+don't read my screen out loud
+don't touch the first paragraph
+don't touch the formatting
+don't touch the files on the desktop
+don't touch the code
+don't touch my code
+don't touch the photos from Rome
+don't touch anything
+don't touch that
+don't touch the rest of the page
+don't start the timer yet
+don't start the music
+don't start without me
+don't start yet
+don't check that box
+don't check the spelling
+don't check the weather
+don't look at the clock
+don't look at me like that
+don't look at the first two pages
+don't look at old mails
+don't enter my address
+don't enter anything in the second field
+don't control the volume
+don't go to the last page
+don't go to that website
+don't go back
+don't go through all the files
+don't work on that
+don't keep the window open
+don't keep asking
+don't keep opening new tabs
+don't let the screen go dark
+never mind
+never mind the mail
+never mind that
+nevermind, open mail
+no
+no thanks
+no, the other one
+no, not that one
+no, the calendar
+no, open Safari
+no, don't
+no, don't save
+no, open the other Safari window
+no more questions
+no more music
+no more notifications from Slack
+no more emails today
+no music please
+no sound
+no problem
+stop
+stop it
+stop that
+stop the music
+stop the timer
+stop the video
+stop the recording
+stop playing
+stop playing music
+stop talking
+stop reading
+stop reading aloud
+stop reading this
+stop scrolling
+stop looking
+stop looking for the file
+stop listening
+stop listening to the Mac
+stop watching
+stop typing
+stop using emojis
+stop using that font
+stop using bold
+stop using capital letters
+stop using the mouse
+stop opening tabs
+stop opening new windows
+stop opening things
+stop opening links in Safari
+stop opening files in Preview
+stop checking
+stop checking the weather
+stop starting Spotify at login
+stop working on that
+stop going back and forth
+stop looking at photos
+quit Spotify
+quit Safari
+quit all apps
+quit everything but Mail
+quit looking for it
+turn off notifications from WhatsApp
+turn off the music
+turn off wifi
+turn off bluetooth and close mail
+switch off do not disturb
+sign out of Slack
+log out of WhatsApp
+log me out of Spotify
+get me out of full screen
+get out of full screen
+take me out of this chat
+take a photo of me
+take the window off the second screen
+take milk off the shopping list
+remove milk from the list
+remove the photos from the desktop
+remove the calendar from the menu bar
+move the window away from the corner
+move Safari away from the Dock
+move Slack out of the way
+move the mail out of the inbox
+keep the window open
+keep going
+keep reading
+keep it short
+keep it out of the summary
+keep the music playing
+keep the calendar open
+keep Safari on the left
+keep Slack in the background
+keep my Mac awake
+keep an eye on my mail
+keep an eye on Slack
+keep notes of this meeting
+keep me out of trouble
+keep Anna out of the loop
+keep the numbers out of the first column
+keep the mail out of the archive
+keep my mail unread
+keep all photos from May
+stay on this page
+stay awake
+stay in Safari
+stay with me
+stay quiet
+stay away from sugar
+stay out of the sun
+stay off the grass
+stay away from music
+stay away from the news
+stay out of my way
+leave
+leave it
+leave it alone
+leave me alone
+leave that alone
+leave the meeting
+leave the zoom meeting
+leave the call
+leave the window where it is
+leave the window alone
+leave the text alone
+leave the first line alone
+leave the numbers alone
+leave the pages alone
+leave my files alone
+leave the volume alone
+leave the rest alone
+leave Safari open
+leave Mail open and close the rest
+leave Slack running
+leave the light on
+leave a note for Tom
+leave a message for Anna
+leave everything as it is
+can you read my mail
+can you read this to me
+can you read the last mail again
+can you open mail
+can you open Safari again
+can you open my calendar again please
+can you check my calendar
+can you use a different font
+can you use my calendar to find a free hour
+can you look at my photos
+can you look at this again
+can you look at the numbers again
+can you go back to the first page again
+could you check the weather again
+could you read the message from Tom again
+could you use Chrome instead
+would you open the notes from Monday again
+will you read the news to me
+you can close it
+you can stop now
+you can go on
+you can delete it
+you can open mail
+you can open it now
+you can send it
+you can use the first one
+you can use my name
+you can read it out loud
+you may go on
+you may send it
+you may delete it
+you may close Safari
+you should see a button there
+you should open the settings first
+you must click on save first
+you're allowed to delete that
+allow it
+allow it once
+allow notifications from Slack
+allow Slack to send notifications
+allow pop-ups in Safari
+allow the camera for Zoom
+enable dark mode
+enable notifications for Mail
+enable the sound again
+enable subtitles
+unlock the screen
+unlock the second page
+unlock the bike
+unblock Tom
+unblock pop-ups
+let me see my calendar
+let me see
+let me know when the mail comes
+let me know when Anna writes in WhatsApp
+let Tom know I'm late
+let's go
+let's see the calendar
+let's open Safari
+let's not
+let's not do that
+let's go to the next page
+let's listen to music again
+is my calendar free on Friday
+is Safari open
+is it okay to close Safari
+is the music too loud
+is Slack fine
+isn't that Mail
+aren't there any new messages
+the music is fine
+the music is ok
+the photos are fine
+the notes are okay
+the notes are fine now
+the second page is fine
+the color is fine
+the calendar is fine
+that's fine
+that's ok
+it's fine
+it's okay
+it's okay to close it
+it's fine to delete the notes
+it's not Mail, it's Outlook
+why does Safari not open
+why is mail not working
+why can't you read my messages
+why can't I open WhatsApp
+WhatsApp does not open
+Mail won't start
+Slack is not working
+Slack is off
+my calendar is not up to date
+my notes are gone
+my photos are gone
+which apps are not allowed
+which apps can you not read
+what can you not do
+what is not allowed in WhatsApp
+how do I keep people out of my calendar
+how do I keep spam away from my mail
+how do I keep Claude out of an app
+how can I stop Mail from opening at login
+how do I block someone in WhatsApp
+make sure not to wake me up
+make sure you don't miss the train
+make sure the timer is off
+make sure it never sleeps
+make sure Safari is closed
+try not to be so formal
+try not to use the word very
+try it again in Safari
+remember not to call me Tom
+remember that I don't eat meat
+remember I never fly on Mondays
+remind me not to open the oven
+remind me to stop reading at ten
+remind me never to call before nine
+tell Anna not to open the mail
+tell Tom I'm not using Slack any more
+tell Anna I'm out of the office
+write Tom that he should not read my mails
+write that nobody may use the car
+write “keep out of the garden” on a sign
+write a note: stay away from the stove
+search for how to keep cats out of the garden
+search my mail for keep out
+type don't open the window
+type never use Word
+add don't use the lift to my notes
+set the status in Slack to away
+set my status in Teams to do not disturb
+hide Slack
+hide all but Safari
+close Mail and leave Safari open
+close everything but don't close Word
+open mail but don't read it to me
+open Notes and stop the music
+open the settings and turn off bluetooth
+find mails that I have not read
+find all photos without people
+show me what I have not read in Slack
+show the messages I never answered
+which mails have I not answered yet
+answer Tom that I can't come
+draft a mail that says I'm not available
+make the text smaller, not bigger
+make it so that Mail does not open links in Chrome
+I don't want to read all of it
+I don't want music
+I don't want to use Safari
+I don't want you to stop
+I don't want you to read it out loud
+I don't want you to use emojis
+I don't want you in my way
+I want you to read it to me
+I want you to open Safari
+I'd rather you called me Max
+I'd prefer you didn't use emojis
+I said open Safari
+I said don't
+I told you to stop
+do not disturb
+do not disturb on
+turn on do not disturb
+do not send it
+do not open the file
+do not change the title
+do not use the old address
+put my phone number in the contacts
+use Chrome instead of Safari
+use Safari, not Chrome
+use Word and not Pages
+use the calendar in Outlook, not Apple's
+use my notes
+use my notes again
+use Notes for that
+use a smaller font again
+work in the background
+work in the first column
+work in silence
+work with me here
+go to the next page
+go to Safari
+go into full screen
+go back to Safari
+go back to Safari again
+go on
+go away
+go away from this page
+off
+nothing
+nobody may see this
+quiet
+shut up
+enough

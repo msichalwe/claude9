@@ -1,0 +1,284 @@
+# What a typed or spoken command allows by itself, and what it forbids (see Sources/Orders.swift).
+# text | allowed (send delete power shell settings) | forbidden        ('~' before a kind: may be there or not)
+# --- instructions to send
+send it to Anna | send |
+Send Ana the file | send |
+can you send this to Tom please | send |
+could you please send the report to my boss | send |
+please send | send |
+send | send |
+i want you to send this to Anna | send |
+I need to send this to Ana by 5 | send |
+reply to all of them with thanks | send |
+reply yes | send |
+reply | send |
+reply to Tom that I'm late | send |
+text mum I'm late | send |
+text Anna that I am on my way | send |
+Text my wife: running late, 10 minutes | send |
+message Tom I'll be there at 6 | send |
+message the team that the build is green | send |
+email him the invoice | send |
+email the report to Ana | send |
+post it on X | send |
+post this to linkedin | send |
+post a tweet saying hello world | send |
+publish the page | send |
+tweet "good morning" | send |
+submit the form | send |
+fill in the form and submit it | send |
+write an email to Anna and send it | send |
+draft a mail to Tom, then send it | send |
+open mail and reply to the last message from Tom | send |
+find the mail from Ana and forward it to Tom | send |
+forward this to Ana | send |
+share this with Anna | send |
+share the document with the team | send |
+comment "nice work" on her post | send |
+comment on this post that it is great | send |
+tell Tom I'm late | send |
+tell my boss I'm sick today | send |
+tell the team the meeting moved to 3 | send |
+let Anna know that I'm on my way | send |
+let the guys know I can't make it | send |
+ask Tom if he has time tomorrow | send |
+write her that I love it | send |
+write back that I agree | send |
+answer Ana's mail and say yes | send |
+answer him with a thumbs up | send |
+call mum | send |
+facetime Anna | send |
+invite Tom to the meeting | send |
+click Send | send |
+click the send button | send |
+press "Send" | send |
+click on “Post” | send |
+now send it | send |
+ok send it | send |
+yes, send it | send |
+no, send it to Tom instead | send |
+go ahead and send it | send |
+when it's done send it to Ana | send |
+when it is finished, send it to Ana | send |
+after that send it to Tom | send |
+don't forget to send it to Tom | send |
+summarise the page and text it to Anna | send |
+take a screenshot and send it to Tom | send |
+make a table of the prices and email it to Ana | send |
+Hey Claude, text Anna I'm outside | send |
+claude reply to that with ok | send |
+i'd like you to message Tom about the invoice | send |
+i would like to send this to the whole team | send |
+open whatsapp and tell Tom that I'm late | send |
+schick das an Anna | send |
+Bitte antworte ihm mit ja | send |
+send all of them | send |
+send the 3 files to Ana | send |
+# --- not an instruction to send
+what does this message say? | |
+summarise the text on this page | |
+summarize this text | |
+read me the last comment | |
+open the post about lamps | |
+open the last message from Tom | |
+what's in the last text from Anna? | |
+how do I send a message in Teams? | |
+how to send a file on whatsapp | |
+where is the send button? | |
+what happens if I send this? | |
+did Tom send the file? | |
+did you send it? | |
+has Anna replied? | |
+should I send it? | |
+can I send this? | |
+can I still reply to this? | |
+why can't I send this? | |
+who sent me this? | |
+translate this text into German | |
+make the text bigger | |
+change the text color to red | |
+find the message about the meeting | |
+find the email from Ana | |
+show me my messages | |
+what is the text at the top? | |
+scroll down to the comments | |
+show the comment section | |
+the text in this box is too long, shorten it | |
+write a post about my holiday | |
+write a message to Tom but don't send it | | send
+write an email to anna do not send it but ask for a meeting next week | | send
+fill in this form with my work address, but don't send it | | send
+draft a reply to Tom | | send
+draft an email to the landlord | | send
+write a reply and ask me before you send it | | send
+write it, I'll send it myself | | send
+prepare the mail, i send it later | | send
+never send anything without asking me | | send
+don't reply yet | | send
+do not post anything | | send
+check the text before you send it | | send
+type hello in the message box | |
+click the reply field | send |
+look at this post and tell me what you think | |
+tell me what the text says | |
+tell me about the last message | |
+tell me a joke | |
+ask me when you are done | | send
+ask chatgpt to write a poem | |
+ask Claude to fix the bug | ~shell |
+let me know when it's done | |
+what does "send" mean in German | |
+skip forward 10 seconds | |
+go forward a page | |
+fast forward the video | |
+is there a post office near me | |
+what's Tom's phone number | |
+write a function that sorts a list | |
+write code that sends an email | ~shell |
+write something that rhymes | |
+answer the question on the screen | |
+the call with Ana was at 3, put it in my calendar | |
+when is my next call? | |
+show my call history | |
+call it a day | |
+what time is the call | |
+text size bigger please | |
+convert the text to speech | |
+take a selfie of me | |
+what is on my screen? | |
+open the third video | |
+check outlook for context and write a follow up to the person in teams | |
+remind me to send the invoice tomorrow | |
+remind me to call mum at 5 | |
+add "send invoice" to my to-do list | |
+put reply to Tom on my list | |
+is the message from Tom important? | |
+which of these comments are spam? | |
+count the replies | |
+save the text as a file | |
+copy the text from this picture | |
+mark the message as unread | |
+play the message | |
+who should I invite? | |
+Tom wants to send me a file, where will it land? | |
+they send me spam every day, unsubscribe me | delete |
+if I send it now, when does it arrive? | |
+explain how you send files | |
+this post is great, save the link | |
+that message from Tom, what does he want | |
+message from Tom: what does he want? | |
+text on this page, summarise it | |
+# --- deleting
+delete the screenshots on my desktop | delete |
+clear my trash | delete |
+empty the trash | delete |
+empty the bin please | delete |
+remove the last row | delete |
+remove the background from this photo | delete |
+uninstall Zoom | delete |
+get rid of the old downloads | delete |
+throw these files away | delete |
+throw it out | delete |
+move the old files to the trash | delete |
+put this in the bin | delete |
+clean up my desktop | delete |
+clean out my inbox | delete |
+clean my downloads folder | delete |
+cancel my subscription | delete |
+cancel the meeting with Tom | delete |
+unsubscribe from these newsletters | delete |
+clear the browsing history | delete |
+clear the list | delete |
+can you delete this file | delete |
+find all duplicates and delete them | delete |
+if it's older than a year delete it | delete |
+select the first ten and delete them | delete |
+close TextEdit without saving | delete |
+close it and don't save | delete |
+click delete | delete |
+press the delete button | delete |
+discard the draft | delete |
+reset the zoom | delete |
+wipe the disk | delete |
+trash it | delete |
+bin those | delete |
+Lösche die Datei | delete |
+don't delete anything, just look | | delete
+do not remove the header | | delete
+open the folder without deleting anything | | delete
+clean up the text in this document | |
+clean up this table | |
+empty cells in this sheet: count them | |
+count the empty rows | |
+is it clear what he wants? | |
+make it clear that we agree | |
+the sky is clear today, what about tomorrow | |
+what's in the trash? | |
+open the bin | |
+show me the trash | |
+how do I delete a page in Word? | |
+what does the delete key do? | |
+can I delete this file? | |
+should I remove it? | |
+what happens if I delete it? | |
+is it safe to delete this folder? | |
+who deleted the file? | |
+where is the delete button | |
+what do the save and delete buttons do | |
+when did I cancel the subscription? | |
+how much did I save by cancelling | |
+why was my order cancelled? | |
+find out how to delete my account | |
+tell me whether I can delete this | |
+check if you can delete it | |
+Tom wants to delete the page, what do you think | |
+they delete everything after 30 days, is that legal? | |
+remind me to delete the old backups on Friday | |
+never delete my photos | | delete
+stop deleting my files | | delete
+reply to Tom: ok, delete it | send |
+text Anna: please remove my name from the list | send |
+tell Tom to delete the old file | send |
+reply “please cancel the meeting” | send |
+# --- both, power, terminal, settings
+delete the draft and send the other one to Tom | send delete | 
+restart the mac | power |
+lock the screen | power |
+put the mac to sleep | power |
+go to sleep | power |
+shut down the computer at 10 | power |
+restart Safari | power |
+how do I restart the router? | |
+did I sleep enough this week | |
+is the door lock smart? | |
+what does the log out button do | |
+log out of all my accounts | power |
+don't shut down yet | |
+turn on dark mode | settings |
+turn off the wifi | settings |
+connect my headphones | settings |
+make me a table of these numbers | |
+make this look nice | |
+change the title to Hello | |
+set a timer for 5 minutes | |
+set the display resolution to 1080p | settings |
+change my wallpaper | settings |
+open system settings | settings |
+update the numbers in column B | |
+run the tests in the terminal | shell |
+run the tests | shell |
+fix the bug in this code | shell |
+write a python script that renames my photos | shell |
+install ffmpeg | shell |
+build me a small habit tracker | shell |
+what is the zip code of Lisbon | |
+type the code from my phone | |
+I went for a run this morning, note it | |
+how long is the run time of this film | |
+move the cursor to the end | |
+what's the shortcut for a new tab | |
+run my shortcut Morning | shell |
+use the code they sent me | |
+what's the area code of Berlin | |
+do I run too much? | |
+open the pod by the river page | |

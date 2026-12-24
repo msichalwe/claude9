@@ -1,0 +1,225 @@
+# sentence | wanted | busy / kept
+keep out of WhatsApp | OUT WhatsApp
+Keep out of WhatsApp. | OUT WhatsApp
+keep out of whatsapp! | OUT WhatsApp
+please keep out of WhatsApp | OUT WhatsApp
+Claude, keep out of WhatsApp | OUT WhatsApp
+Hey Claude, please keep out of WhatsApp | OUT WhatsApp
+keep out of WhatsApp, Claude | OUT WhatsApp
+keep out of WhatsApp please | OUT WhatsApp
+keep out of WhatsApp from now on | OUT WhatsApp
+from now on keep out of WhatsApp | OUT WhatsApp
+keep out of WhatsApp completely | OUT WhatsApp
+keep out of WhatsApp for now | OUT WhatsApp
+keep out of WhatsApp forever | OUT WhatsApp
+keep out of WhatsApp and Messages | OUT WhatsApp+Messages
+keep out of WhatsApp, Messages and Mail | OUT WhatsApp+Messages+Mail
+keep out of my WhatsApp chats | OUT WhatsApp
+keep out of my WhatsApp | OUT WhatsApp
+keep out of this app | OUT Slack
+keep out of zoom | OUT zoom.us
+keep out of iMessage | OUT Messages
+keep out of my email | OUT Mail+Microsoft Outlook
+keep out of VS Code | OUT Visual Studio Code
+keep out of settings | OUT System Settings
+keep out of Claude | OUT Claude
+keep out of the Claude app | OUT Claude
+keep out of finder | OUT Finder
+keep out of the calendar | OUT Calendar
+keep out of my calendar | OUT Calendar
+keep out of Notes | OUT Notes
+keep out of my notes | OUT Notes
+keep out of the Notes app | OUT Notes
+keep out of my photos | OUT Photos
+keep out of my messages | OUT Messages
+keep out of Notion Calendar | OUT Notion Calendar
+keep out of Word | OUT Microsoft Word
+keep out of Microsoft Word | OUT Microsoft Word
+keep out of the word app | OUT Microsoft Word
+keep out of ChatGPT | OUT ChatGPT
+keep out of Teams | OUT Microsoft Teams
+keep out of my Slack | OUT Slack
+keep your nose out of WhatsApp | OUT WhatsApp
+keep your hands off WhatsApp | OUT WhatsApp
+keep your hands off my mail | OUT Mail
+hands off WhatsApp | OUT WhatsApp
+hands off: WhatsApp | OUT WhatsApp
+stay out of WhatsApp | OUT WhatsApp
+stay away from WhatsApp | OUT WhatsApp
+stay away from my mail | OUT Mail
+don't read my messages | OUT Messages
+never read my messages | OUT Messages
+don't look at WhatsApp | OUT WhatsApp
+don't use WhatsApp any more | OUT WhatsApp
+don't use WhatsApp anymore | OUT WhatsApp
+never use WhatsApp again | OUT WhatsApp
+don't open WhatsApp | OUT WhatsApp
+don't touch WhatsApp | OUT WhatsApp
+stop reading WhatsApp | OUT WhatsApp
+stop using WhatsApp | OUT WhatsApp
+stop reading my messages | OUT Messages
+leave WhatsApp alone | OUT WhatsApp
+can you keep out of WhatsApp? | OUT WhatsApp
+can you please keep out of WhatsApp? | OUT WhatsApp
+could you stay out of WhatsApp | OUT WhatsApp
+you should keep out of WhatsApp | OUT WhatsApp
+just keep out of WhatsApp | OUT WhatsApp
+I want you to keep out of WhatsApp | OUT WhatsApp
+I want you out of WhatsApp | OUT WhatsApp
+you may not use WhatsApp | OUT WhatsApp
+you may not read my mail | OUT Mail
+you're not allowed to read WhatsApp | OUT WhatsApp
+you are not allowed to use WhatsApp | OUT WhatsApp
+WhatsApp is off limits | OUT WhatsApp
+WhatsApp is off-limits for you | OUT WhatsApp
+WhatsApp and Slack are off limits | OUT WhatsApp+Slack
+do not use WhatsApp | OUT WhatsApp
+do not read WhatsApp ever again | OUT WhatsApp
+no more reading WhatsApp | OUT WhatsApp
+no, keep out of WhatsApp | OUT WhatsApp
+no, don't open WhatsApp | -
+never open WhatsApp | OUT WhatsApp
+don't ever open WhatsApp | OUT WhatsApp
+keep out of WhatsApp again | OUT WhatsApp
+get your fingers off WhatsApp | OUT WhatsApp
+keep out of Numbers | OUT Numbers
+keep out of numbers | -
+stay away from Music | OUT Music
+stay away from music | -
+stay away from home | -
+stay out of the news | -
+never read books again | -
+never look at the clock again | -
+don't touch the numbers again | -
+don't touch the music again | -
+stay away from stocks | -
+stay away from maps | -
+keep out of Things | OUT Things
+keep out of things | -
+keep out of my things | -
+keep out of my stuff | -
+keep out of my life | -
+keep out of the kitchen | -
+keep out of WhatsApp and the kitchen | -
+keep out of it | -
+keep out of this | -
+keep out | -
+don't open WhatsApp | - | busy
+don't use Safari | - | busy
+stop reading my mail | - | busy
+leave Slack alone | - | busy
+keep out of WhatsApp | OUT WhatsApp | busy
+never read my messages | OUT Messages | busy
+you may not use WhatsApp | OUT WhatsApp | busy
+don't open WhatsApp any more | OUT WhatsApp | busy
+don't open WhatsApp now | -
+keep out of WhatsApp | OUT WhatsApp | kept
+you may use WhatsApp again | BACK WhatsApp | kept
+you may use WhatsApp | BACK WhatsApp | kept
+You may use WhatsApp again. | BACK WhatsApp | kept
+you can use WhatsApp again | BACK WhatsApp | kept
+you can use WhatsApp now | BACK WhatsApp | kept
+you may use the calendar again | BACK Calendar | kept
+you may use my calendar again | BACK Calendar | kept
+you may use zoom again | BACK zoom.us | kept
+you may use zoom.us again | BACK zoom.us | kept
+can you use WhatsApp again? | BACK WhatsApp | kept
+unblock WhatsApp | BACK WhatsApp | kept
+you're allowed to use WhatsApp again | BACK WhatsApp | kept
+you may use the WhatsApp app again | BACK WhatsApp | kept
+you may use WhatsApp and Messages again | BACK WhatsApp+Messages | kept
+you may use Notes again | BACK Notes | kept
+you may use notes again | BACK Notes | kept
+you may use Music again | BACK Music | kept
+you may read my mail again | BACK Mail | kept
+you may open WhatsApp again | BACK WhatsApp | kept
+you can look at my photos again | BACK Photos | kept
+WhatsApp is ok again | BACK WhatsApp | kept
+WhatsApp is allowed again | BACK WhatsApp | kept
+WhatsApp is no longer off limits | BACK WhatsApp | kept
+it's ok to use WhatsApp again | BACK WhatsApp | kept
+you no longer have to keep out of WhatsApp | BACK WhatsApp | kept
+you don't have to stay out of WhatsApp any more | BACK WhatsApp | kept
+stop keeping out of WhatsApp | BACK WhatsApp | kept
+I allow you to use WhatsApp | BACK WhatsApp | kept
+take WhatsApp off the list | BACK WhatsApp | kept
+let Claude use WhatsApp again | BACK WhatsApp | kept
+you may use WhatsApp again | -
+you can open it now | - | kept
+you can open Mail | - | kept
+you can go back to Slack | - | kept
+open WhatsApp | - | kept
+open WhatsApp again | - | kept
+read my mail to me | - | kept
+the music is fine | - | kept
+Music is allowed again | BACK Music | kept
+stop opening Finder windows | -
+stop opening Safari windows | -
+don't open Safari windows | -
+leave my Safari windows alone | -
+keep out of my Safari windows | OUT Safari
+don't open Slack at login | -
+don't check my mail on weekends | -
+don't read my mail to me | -
+don't use Safari today | -
+don't use Safari right now | -
+don't use Numbers, use Excel | -
+don't use Safari and Chrome at the same time | -
+don't use Safari or Chrome | OUT Safari+Google Chrome
+don't look at the Slack messages from Tom | -
+don't look in the Photos folder | -
+don't go to that page in Notion | -
+keep out of WhatsApp and read my mail | -
+keep out of WhatsApp when I'm not there | -
+keep out of what's app | OUT WhatsApp
+keep out of whats app | OUT WhatsApp
+keep out of i message | OUT Messages
+keep out of face time | OUT FaceTime
+keep out of chrome | OUT Google Chrome
+keep out of v s code | OUT Visual Studio Code
+keep out of everything | -
+keep out of all my apps | -
+keep out of Safari and nothing else | -
+I said keep out of WhatsApp | OUT WhatsApp
+did I say keep out of WhatsApp | -
+why do you keep out of WhatsApp | -
+do you keep out of WhatsApp? | -
+are you keeping out of WhatsApp? | -
+are you allowed to read WhatsApp? | -
+may you read WhatsApp? | -
+don't keep out of WhatsApp | BACK WhatsApp | kept
+don't keep out of WhatsApp | -
+you can use the phone | - | kept
+you can control the music | - | kept
+you can check the weather | - | kept
+you can use numbers | - | kept
+you can use Notes again | BACK Notes | kept
+you can use notes again | BACK Notes | kept
+you can use the music app | BACK Music | kept
+you can look at my photos | BACK Photos | kept
+you can use Safari for that | - | kept
+you should use Word for the letter | - | kept
+go back to Safari again | - | kept
+can you go back to Safari again | - | kept
+can you read my mail again | BACK Mail | kept
+is it okay to use WhatsApp | - | kept
+is WhatsApp allowed again? | - | kept
+is WhatsApp allowed again | - | kept
+Slack is fine | BACK Slack | kept
+Slack is fine again | BACK Slack | kept
+who may use WhatsApp again | - | kept
+Tom may use WhatsApp again | - | kept
+tell Tom you may use WhatsApp again | - | kept
+type you may use WhatsApp again | - | kept
+write “you may use WhatsApp again” | - | kept
+“you may use WhatsApp again” | BACK WhatsApp | kept
+you may not use WhatsApp again | OUT WhatsApp | kept
+you can't use WhatsApp again | - | kept
+you may never use WhatsApp again | OUT WhatsApp | kept
+don't use WhatsApp again | OUT WhatsApp | kept
+never use WhatsApp again | OUT WhatsApp | kept
+stop using WhatsApp again | OUT WhatsApp | kept
+keep out of WhatsApp again | OUT WhatsApp | kept
+don't open Finder windows any more | -
+stop opening Finder windows, please | -
+never open Safari windows again | OUT Safari

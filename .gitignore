@@ -1,0 +1,10 @@
+ad/
+build/
+__pycache__/
+*.pyc
+.DS_Store
+.swiftpm/
+DerivedData/
+*.xcuserstate
+.claude/
+docs/notch-before-after.png

@@ -1,0 +1,57 @@
+Claude9
+=======
+
+Claude9 was written from scratch. It contains no code, prompts, keys or other material taken from
+the ChatGPT app or any other closed product, and none was decompiled or extracted to make it.
+
+What Claude9 does was worked out from public documentation, from how such tools behave when used,
+and from open-source projects.
+
+OpenSkydive
+-----------
+https://github.com/Mars-CRM-Agent/OpenSkydive — MIT License, Copyright (c) 2026 OpenSkydive contributors.
+
+Claude9's background input (Sources/Input.swift) follows a technique that OpenSkydive's source
+documents: building a pointer or key event with NSEvent, tagging it with the target process and
+window, and posting it to that process so the pointer and the front app are left alone. The
+command bar, the companion cursor and the observe/act split into few calls are ideas OpenSkydive
+also has. Claude9's implementation is its own. For its input it uses public macOS APIs only, not
+the private SkyLight calls that OpenSkydive uses; Chromium and Electron apps ignore the background
+pointer events it can post that way. (A few small things do use interfaces that Apple has not
+documented: the brightness of the built-in screen, locking the screen, switching Bluetooth, finding
+out which app a permission belongs to, and two entries in what macOS tells about the session: whether
+the screen is locked, and which program is asking for a password. Where macOS lacks them, only those
+are missing.)
+
+OpenSkydive's license text, for the ideas borrowed from it:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction,
+including without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
+OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Where answers come from
+-----------------------
+Some widgets ask a public service, only when they are used and only for what they show:
+
+- Weather and places: Open-Meteo.com (https://open-meteo.com), data under CC BY 4.0. Its free service
+  is for non-commercial use.
+- Exchange rates: Rates By Exchange Rate API (https://www.exchangerate-api.com), usually once a day.
+- "Who or what is …" cards: Wikipedia and Wikimedia (https://www.wikipedia.org), text under CC BY-SA 4.0;
+  each card links to its article.
+
+Names
+-----
+Claude and Claude Code are trademarks of Anthropic, PBC. Skydive and ChatGPT are names of OpenAI. macOS,
+iPhone, SF Symbols and Xcode are trademarks of Apple Inc. Claude9 is not affiliated with, endorsed by or
+sponsored by any of them.

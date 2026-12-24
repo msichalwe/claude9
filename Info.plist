@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>Claude9</string>
+    <key>CFBundleDisplayName</key><string>Claude9</string>
+    <key>CFBundleIconFile</key><string>Claude9</string>
+    <key>CFBundleIdentifier</key><string>local.claude9.app</string>
+    <key>CFBundleExecutable</key><string>Claude9</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.13.0</string>
+    <key>CFBundleVersion</key><string>15</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrefersDisplaySafeAreaCompatibilityMode</key><false/>
+    <key>NSCameraUsageDescription</key><string>Claude9 takes a picture or films when you ask it to, and shows you the mirror.</string>
+    <key>NSMicrophoneUsageDescription</key><string>Claude9 listens while you have switched listening on, and records sound when you ask it to.</string>
+    <key>NSNetworkVolumesUsageDescription</key><string>Claude9 looks for the files you ask for on connected servers.</string>
+    <key>NSRemovableVolumesUsageDescription</key><string>Claude9 looks for the files you ask for on connected drives.</string>
+    <key>NSSpeechRecognitionUsageDescription</key><string>Claude9 turns what you say into text, on this Mac.</string>
+    <key>NSAudioCaptureUsageDescription</key><string>Claude9 listens to what the Mac is playing while you have switched that on.</string>
+    <key>NSAppleEventsUsageDescription</key><string>Claude9 asks other apps, such as Excel, Notes, Music, Finder or Outlook, to do what you want done.</string>
+    <key>NSCalendarsFullAccessUsageDescription</key><string>Claude9 reads your calendar when you ask about your day or ask it to learn about you, and adds events you ask for.</string>
+    <key>NSCalendarsUsageDescription</key><string>Claude9 reads your calendar when you ask about your day or ask it to learn about you, and adds events you ask for.</string>
+    <key>NSRemindersFullAccessUsageDescription</key><string>Claude9 reads your reminders when you ask for them, adds the ones you ask for and ticks off the ones you press.</string>
+    <key>NSContactsUsageDescription</key><string>Claude9 looks up names, birthdays and how people are related to you, so it knows who you mean.</string>
+    <key>NSPhotoLibraryUsageDescription</key><string>Claude9 reads when and roughly where you take photos, and album names. No picture leaves your Mac.</string>
+    <key>NSBluetoothAlwaysUsageDescription</key><string>Claude9 switches Bluetooth and shows the battery of your headphones, keyboard and mouse.</string>
+    <key>NSDesktopFolderUsageDescription</key><string>Claude9 finds, opens and tidies files on your Desktop when you ask it to.</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>Claude9 finds and opens your documents when you ask it to.</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>Claude9 finds and opens your downloads when you ask it to.</string>
+</dict>
+</plist>
