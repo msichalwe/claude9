@@ -177,7 +177,7 @@ private class GMacBody: GalleryBody {
         if Safety.shared.stopped { tell("Claude9 is stopped. Resume it in the notch first.") }
         return Safety.shared.stopped
     }
-    func settings(_ pane: String) { if !halted(), sample == nil, let u = URL(string: "x-apple.systempreferences:" + pane) { NSWorkspace.shared.open(u) } }
+    func settings(_ pane: String) { if !halted(), sample == nil, let u = URL(string: "x-apple.systempreferences:" + pane) { openForThem(u) } }
     /// What was pressed and is not done yet, in one line for each thing that can be changed.
     private var waiting: [String: Int] = [:], lines: [String: DispatchQueue] = [:]
     /// Until it is done, an older reading must not draw over it.

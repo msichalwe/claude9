@@ -415,7 +415,7 @@ final class TargetRing {
         let p = panel ?? make()
         let f = NSRect(x: r.minX - 8, y: top - r.maxY - 8, width: r.width + 16, height: r.height + 16)
         let fresh = !p.isVisible
-        p.setFrame(f, display: true)
+        p.setFrame(onStage(f), display: true)
         CATransaction.begin(); CATransaction.setDisableActions(true)
         line.frame = CGRect(origin: .zero, size: f.size)
         line.path = CGPath(roundedRect: CGRect(x: 4, y: 4, width: f.width - 8, height: f.height - 8), cornerWidth: min(10, f.height / 3), cornerHeight: min(10, f.height / 3), transform: nil)

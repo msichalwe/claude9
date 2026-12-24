@@ -7,6 +7,10 @@ import QuartzCore
 /// Where the notch is on a screen, or where one would be.
 /// Test copies only: everything of theirs stands far outside the screen and never takes the person's keyboard.
 let offStage = testMode && testSwitch("CLAUDE9_STAGE") == "off"
+/// Where a window of such a copy really stands. What the app reckons with stays the same.
+func onStage(_ r: NSRect) -> NSRect { offStage && r.minX > -15_000 ? r.offsetBy(dx: -30_000, dy: 0) : r }
+/// Opens a page, a file or a pane of System Settings: not for such a copy.
+@discardableResult func openForThem(_ u: URL) -> Bool { offStage || NSWorkspace.shared.open(u) }
 /// For pictures: windows come up behind all others and never take the keyboard.
 var backstage = false
 
@@ -70,6 +74,34 @@ final class IslandPanel: NSPanel {
     override var canBecomeMain: Bool { false }
     override func constrainFrameRect(_ r: NSRect, to screen: NSScreen?) -> NSRect { r }
     override func cancelOperation(_ sender: Any?) { onEscape() }
+
+    // A test copy (`offStage`) stands outside the screen, and only believes that it has the keyboard.
+    private static weak var believed: IslandPanel?
+    override func setFrame(_ r: NSRect, display d: Bool) { super.setFrame(onStage(r), display: d) }
+    override func setFrameOrigin(_ p: NSPoint) { super.setFrameOrigin(onStage(NSRect(origin: p, size: frame.size)).origin) }
+    override func orderFrontRegardless() {
+        if offStage { super.setFrame(onStage(frame), display: false) }
+        super.orderFrontRegardless()
+    }
+    override var isKeyWindow: Bool { offStage ? IslandPanel.believed === self : super.isKeyWindow }
+    override func makeKey() {
+        guard offStage else { super.makeKey(); return }
+        guard canBecomeKey, IslandPanel.believed !== self else { return }
+        let old = IslandPanel.believed
+        IslandPanel.believed = self
+        if let old { NotificationCenter.default.post(name: NSWindow.didResignKeyNotification, object: old) }
+        NotificationCenter.default.post(name: NSWindow.didBecomeKeyNotification, object: self)
+    }
+    override func makeKeyAndOrderFront(_ s: Any?) {
+        guard offStage else { super.makeKeyAndOrderFront(s); return }
+        orderFrontRegardless(); makeKey()
+    }
+    override func orderOut(_ s: Any?) {
+        super.orderOut(s)
+        guard offStage, IslandPanel.believed === self else { return }
+        IslandPanel.believed = nil
+        NotificationCenter.default.post(name: NSWindow.didResignKeyNotification, object: self)
+    }
 
     init(size: CGSize) {
         super.init(contentRect: CGRect(origin: .zero, size: size), styleMask: [.borderless, .nonactivatingPanel], backing: .buffered, defer: false)

@@ -116,8 +116,8 @@ private func whole(_ v: Any?, _ r: ClosedRange<Int>) -> Int? { number(v).map { I
 /// What the person sets in motion with a press on a card goes no further while Claude9 is stopped.
 private enum DeskDo {
     static var may: Bool { !Safety.shared.stopped && !testMode }
-    static func open(_ u: URL) { if may, !NSWorkspace.shared.open(u) { NSSound.beep() } }
-    static func reveal(_ u: URL) { if may { NSWorkspace.shared.activateFileViewerSelecting([u]) } }
+    static func open(_ u: URL) { if may, !openForThem(u) { NSSound.beep() } }
+    static func reveal(_ u: URL) { if may, !offStage { NSWorkspace.shared.activateFileViewerSelecting([u]) } }
     static func copy(_ s: String) { guard !testMode else { return }; let p = NSPasteboard.general; p.clearContents(); p.setString(s, forType: .string) }
 }
 

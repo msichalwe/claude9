@@ -1327,7 +1327,7 @@ final class Island: NSObject, NSTextViewDelegate, NSWindowDelegate {
         else if Senses.allowed, !stopped { Senses.toggleListening() }
     }
     static func openPermission() {
-        if let u = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility") { NSWorkspace.shared.open(u) }
+        if let u = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility") { openForThem(u) }
     }
     func stopOrGoOn() { if Hold.on { goOn() } else { stopPressed() } }
 

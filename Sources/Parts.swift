@@ -14,7 +14,7 @@ enum Parts {
     static func start() {
         Widgets.shared.onChoice = { id, answer in chosen(id, answer) }
         Widgets.shared.onClosed = { Unfinished.shared.closed($0); Runner.closed($0); First.closed($0) }
-        Answers.onOpen = { NSWorkspace.shared.open($0) }
+        Answers.onOpen = { openForThem($0) }
         Answers.onAsk = { AgentHub.shared.pressed($0) }
         Local.shared.prepare()
         Unfinished.shared.start()
@@ -42,7 +42,7 @@ enum Parts {
         w.onSend = { AgentHub.shared.byHand = stranger(NSApp.currentEvent) == nil; AgentHub.shared.submit($0) }
         w.onStopJob = { Jobs.shared.stop($0) }
         w.onTellJob = { id, t in do { try Jobs.shared.tell(id, t) } catch { w.add((error as? C9Error)?.msg ?? "\(error)", .error) } }
-        w.onOpenFolder = { NSWorkspace.shared.activateFileViewerSelecting([$0]) }
+        w.onOpenFolder = { if !offStage { NSWorkspace.shared.activateFileViewerSelecting([$0]) } }
         for j in Jobs.shared.all.reversed() { w.changed(j) }
     }
 
@@ -560,6 +560,7 @@ enum Parts {
             if answer == "Continue" { PendingBody.again(n); return }
             if answer == "Close" { Widgets.shared.close(id); return }
             guard let out = outs[n], let f = out.main else { return }
+            if offStage { return }
             if answer == "Open" { NSWorkspace.shared.open(f) } else { NSWorkspace.shared.activateFileViewerSelecting(out.files.isEmpty ? [f] : out.files) }
         default:
             AgentHub.shared.hand(answer, why: "The user has just pressed “\(answer)” on your card “\(id)”.", typed: false, asked: Widgets.shared.asks(id))

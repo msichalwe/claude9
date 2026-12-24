@@ -3942,7 +3942,7 @@ final class LookoutMac: LookoutWorld {
                       secs: 30, symbol: "eye", until: Date().addingTimeInterval(LookoutMac.days), weight: 0.95)
         o.bare = Self.bare
         // (Looked at once more: nothing but a page of the public web is opened, whoever has put this here.)
-        if let page { o.yes = { if let u = LookoutWeb.link(page.absoluteString) { NSWorkspace.shared.open(u) } } }
+        if let page { o.yes = { if let u = LookoutWeb.link(page.absoluteString) { openForThem(u) } } }
         offer(o, seen)
     }
     /// The page in front of them. nil: there is none, or it looks private.
@@ -3976,6 +3976,7 @@ final class LookoutMac: LookoutWorld {
     func battery() -> (percent: Int, charging: Bool, plugged: Bool)? { MacPower.battery().map { ($0.percent, $0.charging, $0.plugged) } }
     /// They have pressed “Show me”.
     private static func show(_ l: LookoutSay.Line, _ w: LookoutWatch, _ window: AXKey?, _ tab: AXKey?) {
+        if offStage { return }
         if !l.app.isEmpty {
             guard let u = NSWorkspace.shared.urlForApplication(withBundleIdentifier: l.app) else { return }
             return NSWorkspace.shared.openApplication(at: u, configuration: NSWorkspace.OpenConfiguration()) { _, _ in }

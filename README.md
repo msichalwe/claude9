@@ -165,7 +165,9 @@ The full list is in [How it works](docs/how-it-works.md#limits).
 
 ## The film
 
-He jumped. Nine didn't.
+<p align="center"><a href="https://www.youtube.com/shorts/7w_sYI1UCSo"><img src="docs/images/film.jpg" width="720" alt="Three stills of the film: a clay skydiver who screams, Nine asleep in the notch while a card translates the scream into Spanish, and the words 54 WIDGETS. Click to watch it on YouTube."></a></p>
+
+He jumped. Nine didn't. [Watch it on YouTube](https://www.youtube.com/shorts/7w_sYI1UCSo) (38 seconds, with sound).
 
 It is all digital clay: scripts in Blender model every figure, the music is computed too, and Claude wrote both. No stock, no generated footage. The scenes of the app are simulated and shortened. In the film your mouse has the day off, and Nine asks before it sends. In the app it borrows your pointer at first, and does not ask when your own words already told it to.
 

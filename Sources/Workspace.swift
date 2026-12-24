@@ -48,8 +48,10 @@ final class Workspace: NSObject, NSWindowDelegate {
         let w = makeWindow()
         if w.isMiniaturized { w.deminiaturize(nil) }
         seen(true)                                      // first, so that it does not come up with what it showed last time
-        NSApp.activate(ignoringOtherApps: true)
-        w.makeKeyAndOrderFront(nil)
+        if offStage { w.setFrame(onStage(w.frame), display: false); w.orderFrontRegardless() } else {
+            NSApp.activate(ignoringOtherApps: true)
+            w.makeKeyAndOrderFront(nil)
+        }
         w.makeFirstResponder(root.field.text)
         root.greet()
     }
@@ -153,6 +155,7 @@ final class Workspace: NSObject, NSWindowDelegate {
 
 /// The app has no Window menu, so the two keys that every window knows are handled here.
 private final class WorkWindow: NSWindow {
+    override func constrainFrameRect(_ r: NSRect, to screen: NSScreen?) -> NSRect { offStage ? r : super.constrainFrameRect(r, to: screen) }
     override func performKeyEquivalent(with e: NSEvent) -> Bool {
         if e.modifierFlags.intersection([.command, .shift, .option, .control]) == .command {
             switch e.charactersIgnoringModifiers {
